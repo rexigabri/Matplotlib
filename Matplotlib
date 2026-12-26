@@ -1,0 +1,37 @@
+import matplotlib.pyplot as plt
+
+months = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun']
+sales = [25000, 30000, 22000, 40000, 35000, 50000]
+plt.plot(months, sales, marker='o')
+
+plt.title('Monthly Sales Analysis')
+plt.xlabel('Month')
+plt.ylabel('Sales')
+
+plt.grid(True)
+
+plt.show()
+
+
+import matplotlib.pyplot as plt
+plt.bar(months, sales)
+
+plt.title('Monthly Sales Analysis')
+plt.xlabel('Month')
+plt.ylabel('Sales')
+
+plt.grid(axis='y')
+
+plt.show()
+
+
+import matplotlib.pyplot as plt
+highest_sales = max(sales)
+
+index = sales.index(highest_sales)
+
+highest_month = months[index]
+
+print("Highest Sales Month:", highest_month)
+print("Highest Sales:", highest_sales)
+
