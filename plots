@@ -1,0 +1,42 @@
+import matplotlib.pyplot as plt
+
+# Dataset
+months = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun']
+sales = [25000, 30000, 22000, 40000, 35000, 50000]
+
+# 1. Line Plot
+plt.plot(months, sales, marker='o')
+plt.title('Monthly Sales - Line Plot')
+plt.xlabel('Month')
+plt.ylabel('Sales')
+plt.grid(True)
+plt.show()
+
+# 2. Bar Plot
+plt.bar(months, sales)
+plt.title('Monthly Sales - Bar Plot')
+plt.xlabel('Month')
+plt.ylabel('Sales')
+plt.grid(axis='y')
+plt.show()
+
+# 3. Horizontal Bar Plot
+plt.barh(months, sales)
+plt.title('Monthly Sales - Horizontal Bar Plot')
+plt.xlabel('Sales')
+plt.ylabel('Month')
+plt.grid(axis='x')
+plt.show()
+
+# 4. Histogram
+plt.hist(sales, bins=5)
+plt.title('Monthly Sales - Histogram')
+plt.xlabel('Sales')
+plt.ylabel('Frequency')
+plt.grid(axis='y')
+plt.show()
+
+# 5. Pie Chart
+plt.pie(sales, labels=months)
+plt.title('Monthly Sales - Pie Chart')
+plt.show()
